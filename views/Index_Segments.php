@@ -518,7 +518,7 @@ HTML;
 
                 <div class="footer_fa_links">
                     <a href="" style="color:#000"><i class="fa fa-facebook"></i></a> &nbsp;
-                    <a href=""><img src="/static/images/tiktok_logo.png" style="height:24px;width:auto;margin-bottom:-4px"/></a> &nbsp;
+                    <a href=""><img src="/static/images/icons/tiktok_logo.png" style="height:24px;width:auto;margin-bottom:-4px"/></a> &nbsp;
                     <a href="" style="color:#000"><i class="fa fa-instagram"></i></a> &nbsp;
                     <a href="" style="color:#000"><i class="fa fa-youtube-play"></i></a> &nbsp;
                 </div>
