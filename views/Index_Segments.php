@@ -176,7 +176,7 @@ HTML;
                             </a>
                             <a href="#" class="category-card">
                                 <div class="category-icon blue">
-                                    <i class="fa fa-mobile-alt"></i>
+                                    <i class="fa fa-money"></i>
                                 </div>
                                 <h3>Financial Services</h3>
                                 <p>(Airtime, Bills)</p>
