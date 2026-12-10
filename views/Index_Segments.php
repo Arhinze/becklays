@@ -33,6 +33,7 @@ class Index_Segments{
                 <div class="header_search_icon" style="margin-left:9px;margin-top:8px">
                     <i class="fa fa-search" style="font-size:21px" onclick="show_div('header_search')"></i>&nbsp;
                     <i class="fa fa-heart-o" style="font-size:21px"></i>&nbsp;
+                    <a href="/cart"><img src="/static/images/icons/shopping_cart.png" style="width:24px;height:auto"/><!--<i class="fa fa-shopping-cart" style="color:#ff9100"></i>--></a><span id="index_num_of_products_in_cart" style="font-size:12px;padding:1px 5px;margin-left:-4px;margin-bottom:10px;border-radius:100%;color:#fff;background-color:#ff9100">$number_of_products_in_cart</span>&nbsp;
                 </div>
 
                 <div class="header_search" id="header_search" style="display:none">
@@ -40,9 +41,9 @@ class Index_Segments{
                     <span class="x_remove" onclick="clear_and_close('header_search')"><i class="fa fa-times"></i></span>
                 </div> 
 
-                <div class="header_shopping_cart">
-                    <a href="/cart"><img src="/static/images/icons/shopping_cart.png" style="width:24px;height:auto"/><!--<i class="fa fa-shopping-cart" style="color:#ff9100"></i>--></a><span id="index_num_of_products_in_cart" style="font-size:12px;padding:1px 5px;margin-left:-4px;margin-top:-6px;border-radius:100%;color:#fff;background-color:#ff9100">$number_of_products_in_cart</span>
-                </div> 
+                <!--<div class="header_shopping_cart">
+                    <a href="/cart"><img src="/static/images/icons/shopping_cart.png" style="width:24px;height:auto"/></a><span id="index_num_of_products_in_cart" style="font-size:12px;padding:1px 5px;margin-left:-4px;margin-bottom:10px;border-radius:100%;color:#fff;background-color:#ff9100">$number_of_products_in_cart</span>
+                </div>-->
             </div> <a name="#top"></a> 
             <!-- end of .headers --> 
 HTML;
