@@ -44,12 +44,6 @@ button {
    HEADER
    ===================================== */
 
-.header {
-    width: 100%;
-    background: #fff;
-    border-bottom: 1px solid var(--border);
-}
-
 .top-header {
     max-width: 1440px;
     margin: auto;
@@ -1249,7 +1243,7 @@ h1, h2, h3, h4, h5, h6{
     left:0;
     overflow-y: scroll;
     background-color: #fff;
-    z-index:3;
+    z-index:5;
     display:none;
 
     /* Hide scrollbar for IE, Edge and Firefox */
@@ -1280,7 +1274,7 @@ h1, h2, h3, h4, h5, h6{
     top:0;
     right:0;
     bottom:0;
-    z-index:1;
+    z-index:4;
 }
 
 .menu-box:checked ~ .menu_list {
