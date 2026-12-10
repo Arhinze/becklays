@@ -1357,7 +1357,7 @@ h1, h2, h3, h4, h5, h6{
     padding:0;
     overflow:scroll;
     width:93%;
-    background-color: var(--background);
+    background-color: var(--muted);
     border-radius: 6px;
     /* Hide scrollbar for IE, Edge and Firefox */
     -ms-overflow-style: none;  /* IE and Edge */
