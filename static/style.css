@@ -1028,6 +1028,9 @@ button {
     background-color: var(--primary);
     color:var(--background);
     border-radius: 6px;
+    font-size: 12px;
+    text-align: center;
+    margin-top: 3px;
 }
 
 
