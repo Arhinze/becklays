@@ -142,7 +142,6 @@ HTML;
         public static function body($site_name = SITE_NAME_SHORT, $site_url = SITE_URL, $number_of_products_in_cart = INDEX_NUM_OF_PRODUCTS_IN_CART){
             $site_name_uc = strtoupper($site_name);
             $site_menu = Index_Segments::site_menu();
-            $js_version = filemtime($_SERVER["DOCUMENT_ROOT"]."/static/index_carousel.js");
 
             echo <<<HTML
                 <div class="main_body">
