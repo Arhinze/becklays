@@ -1222,15 +1222,15 @@ h1, h2, h3, h4, h5, h6{
 }
 
 .white_background{
-    background-color:var(--site_color_alt);
+    background-color:var(--text);
     color:#0e0d0d;
     padding:12px;
 }
 
 .button{
-    background-color:var(--site_color_main);
+    background-color:var(--background);
     font-weight:bold;
-    color:var(--site_color_alt);
+    color:var(--text);
     font-size:18px;
     margin:19px 0px;
     border:0px;
@@ -1294,21 +1294,21 @@ h1, h2, h3, h4, h5, h6{
     display:flex;
     width:100%;
     padding:6px 0;
-    background-color:var(--site_color_main);
+    background-color:var(--background);
     overflow: hidden;
     /*box-shadow: 0 3px 3px 0 #ffe2bb;*/
     z-index:3;
 }
 
 .headers a{
-    color:var(--site_color_alt);
+    color:var(--text);
 }
 
 .site_name{
-    color:var(--site_color_alt);
+    color:var(--text);
     font-size:21px;
     margin:12px 6px 6px 6px;
-    background-color: var(--site_color_main);
+    background-color: var(--background);
 }
 
 .site_logo{
@@ -1343,8 +1343,8 @@ h1, h2, h3, h4, h5, h6{
 .header_search_icon {
     position:absolute;
     float:right;
-    right:5px;
-    top:18px;
+    right:10px;
+    top:10px;
     font-size:24px;
     color:#000
 }
@@ -1765,13 +1765,13 @@ h1, h2, h3, h4, h5, h6{
 }
 
 @keyframes fade{
-    from{background-color:var(--site_color_main);}
-    to{background-color: var(--site_color_alt);}
+    from{background-color:var(--background);}
+    to{background-color: var(--text);}
 }
 
 @keyframes fade2{
-    from{background-color:var(--site_color_main);color:var(--site_color_alt)}
-    to{background-color: #fff;color:var(--site_color_main)}
+    from{background-color:var(--background);color:var(--text)}
+    to{background-color: #fff;color:var(--background)}
 }
 
 @keyframes rotate {
@@ -1807,7 +1807,7 @@ h1, h2, h3, h4, h5, h6{
 
 .header_text{
     margin-top: 18px;
-    color:var(--site_color_main);
+    color:var(--background);
     font-size: 30px;
     text-align:center;
 }
@@ -1828,7 +1828,7 @@ h1, h2, h3, h4, h5, h6{
     height:150px;
     border:2px solid #ccc;
     box-sizing:border-box;
-    background-color:var(--site_color_main);
+    background-color:var(--background);
     border-radius:6px;
     font-size:15px;
     font-family:arial;
@@ -1837,8 +1837,8 @@ h1, h2, h3, h4, h5, h6{
 }
 
 .get_started{
-    background-color: var(--site_color_alt);
-    color:var(--site_color_main);
+    background-color: var(--text);
+    color:var(--background);
     border-radius: 9px;
     border:1px solid #ff9100;
     padding:12px;
@@ -1861,7 +1861,7 @@ h1, h2, h3, h4, h5, h6{
     width:30px;
     height:30px;
     border-radius: 100%;
-    border: 1px solid var(--site_color_main);
+    border: 1px solid var(--background);
 }
 
 .bt_input_div{
@@ -1872,7 +1872,7 @@ h1, h2, h3, h4, h5, h6{
 }
 
 .faq .header_text{
-    color:var(--site_color_alt);
+    color:var(--text);
 }
 
 .login, .sign-up{
@@ -1882,24 +1882,24 @@ h1, h2, h3, h4, h5, h6{
 }
 
 .login a, .sign-up a{
-    color:var(--site_color_alt) !important;
+    color:var(--text) !important;
 }
 
 .action_button {
     padding:6px;
-    background-color: var(--site_color_alt);
+    background-color: var(--text);
     border-radius: 8px;
     width:fit-content;
-    color:var(--site_color_main);
+    color:var(--background);
     border:0;
 }
 
 .long_action_button{
     padding:9px 6px;
     text-align: center;
-    background-color: var(--site_color_alt);
+    background-color: var(--text);
     border-radius:18px;
-    color:var(--site_color_main);
+    color:var(--background);
     border:0;
     width:90%;
     max-width:600px;
@@ -1927,8 +1927,8 @@ h1, h2, h3, h4, h5, h6{
 }
 
 .new-dashboard-head{
-    background-color: var(--site_color_main);
-    color:var(--site_color_alt);
+    background-color: var(--background);
+    color:var(--text);
     padding:6px;
 }
 
@@ -1960,10 +1960,10 @@ h1, h2, h3, h4, h5, h6{
     top:40%;
     left:8%;
     right:8%;
-    background-color:var(--site_color_alt);
-    color:var(--site_color_main);
+    background-color:var(--text);
+    color:var(--background);
     box-shadow:0px 0px 3px #fff;
-    border:solid var(--site_color_main);
+    border:solid var(--background);
     border-radius:6px;
     padding:24px;
     animation:pop_up .2s 1 2s reverse;
@@ -2036,7 +2036,7 @@ h1, h2, h3, h4, h5, h6{
 }
 
 .about_us{
-   background-color:var(--site_color_main);
+   background-color:var(--background);
    color: #fff;
    padding:5% 3%;    
 }
@@ -2057,10 +2057,10 @@ h1, h2, h3, h4, h5, h6{
 
 .certificate_button{
     padding: 16px;
-    background-color: var(--site_color_alt);
+    background-color: var(--text);
     letter-spacing: 2px;
     font-size:11px;
-    color:var(--site_color_alt);
+    color:var(--text);
 }
 
 .certificate_img{
@@ -2074,7 +2074,7 @@ h1, h2, h3, h4, h5, h6{
 .clients-new-parent{
     display: flex;
     color:#000;
-    background-color:var(--site_color_alt);
+    background-color:var(--text);
     overflow-x:visible;
     width:2700px;
 }
@@ -2094,7 +2094,7 @@ h1, h2, h3, h4, h5, h6{
     border-radius: 8px;
     box-shadow:0 0 7px 0 #ff9100;
     color:#000;
-    background-color:var(--site_color_alt)
+    background-color:var(--text)
 }
 
 .clients_text_top {
@@ -2211,7 +2211,7 @@ h1, h2, h3, h4, h5, h6{
 .search-button {
     border-radius: 0px 6px 6px 0px;
     background-color:#f00;
-    color:var(--site_color_alt);
+    color:var(--text);
     margin-left:-69px;
     height:26px;
     border:0px;
@@ -2222,8 +2222,8 @@ h1, h2, h3, h4, h5, h6{
     padding:6px;
     background-color:#fff;
     font-size:15px;
-    color:var(--site_color_alt);
-    border:1px solid var(--site_color_alt);
+    color:var(--text);
+    border:1px solid var(--text);
     border-radius: 6px;
 }
 
@@ -2238,7 +2238,7 @@ h1, h2, h3, h4, h5, h6{
     left:12px;
     padding:3px 12px 3px 6px;
     border-right:2px solid #bbb7b7;
-    color:var(--site_color_alt);
+    color:var(--text);
 }
 
 .new-input {
@@ -2246,7 +2246,7 @@ h1, h2, h3, h4, h5, h6{
     height:37px;
     margin-top:6px;
     background-color: #fff;
-    color:var(--site_color_alt);
+    color:var(--text);
     font-weight:bold;
     font-size:18px;
     border:1px solid #525050;
@@ -2259,15 +2259,15 @@ h1, h2, h3, h4, h5, h6{
     width:90%;
     height:100px;
     background-color:#03010f;
-    color:var(--site_color_alt);
+    color:var(--text);
     border:1px solid #fff;
     border-radius: 6px;
 }
 
 /*other pages*//**/
 .sign-in-page{
-    background-color:var(--site_color_alt);
-    color:var(--site_color_main);
+    background-color:var(--text);
+    color:var(--background);
     margin:105px 15px;
     padding:12px 8px;
     border-radius:8px;
@@ -2286,7 +2286,7 @@ h1, h2, h3, h4, h5, h6{
 .fa-user-login {
     margin-right:18px;
     font-size:30px;
-    background-color: var(--site_color_alt);
+    background-color: var(--text);
     width:45px; 
     height:39px;
     padding-top:6px;
@@ -2303,21 +2303,21 @@ h1, h2, h3, h4, h5, h6{
 
 .new-sign-in-head-caption{
     font-size:21px;
-    color:var(--site_color_alt);
+    color:var(--text);
     margin-top:9px;
     font-weight:bold;
 }
 
 .sign-in-page .fa-user-login {
-    background-color:var(--site_color_main);
+    background-color:var(--background);
 }
 
 .sign-in-page .new-sign-in-head-caption{
-    color:var(--site_color_main);
+    color:var(--background);
 }
 
 .sign-in-page .fa-user {
-    color:var(--site_color_alt);
+    color:var(--text);
 }
 
 .sign-in-box{
@@ -2331,7 +2331,7 @@ h1, h2, h3, h4, h5, h6{
 }
 
 .sign-in-box a{
-    color:var(--site_color_main);
+    color:var(--background);
     font-weight:bold;
 }
 
@@ -2340,7 +2340,7 @@ h1, h2, h3, h4, h5, h6{
     background-color:#111111;
     padding:9px;
     border-radius:6px;
-    box-shadow: 0 0 3px 0 var(--site_color_alt);
+    box-shadow: 0 0 3px 0 var(--text);
 }
 
 .code1, .code2, .code3, .code4, .code5, .code0{
@@ -2377,20 +2377,20 @@ h1, h2, h3, h4, h5, h6{
 
 .investor_input, .investor_input2{
     height:24px;
-    border:1px solid var(--site_color_alt);
-    border-right:49px solid var(--site_color_alt);
+    border:1px solid var(--text);
+    border-right:49px solid var(--text);
     width:70%;
     border-radius:4px;
     margin-top:12px;
 }
 
 .investor_input2{
-    border-right:71px solid var(--site_color_alt) !important;
+    border-right:71px solid var(--text) !important;
 }
 
 .calculator{
     border-radius:6px;
-    box-shadow:0px 0px 9px 0px var(--site_color_alt);
+    box-shadow:0px 0px 9px 0px var(--text);
     padding:18px;
     margin:6% 3%;
 }
@@ -2410,9 +2410,9 @@ h1, h2, h3, h4, h5, h6{
     padding: 6px 12px;
     border:1px solid #525050;
     border-radius:6px;
-    /*background-color:var(--site_color_alt);*/
-    /*color:var(--site_color_main);*/
-    background-color:var(--site_color_main);
+    /*background-color:var(--text);*/
+    /*color:var(--background);*/
+    background-color:var(--background);
     color:#000; 
     box-shadow:0 0 9px 0 #ff9100;
 }
@@ -2422,7 +2422,7 @@ h1, h2, h3, h4, h5, h6{
 }
 
 .dashboard_div:hover, .dashboard_div:active{
-    box-shadow:0 0 9px 0 var(--site_color_alt);
+    box-shadow:0 0 9px 0 var(--text);
 }
 
 .dashboard_lower_div{
@@ -2446,7 +2446,7 @@ h1, h2, h3, h4, h5, h6{
 
 .hidden-menu-div{
     display:none;
-    background-color:var(--site_color_alt); 
+    background-color:var(--text); 
     border-radius:6px;
     padding:6px;
     line-height:25px;
@@ -2457,21 +2457,21 @@ h1, h2, h3, h4, h5, h6{
 
 .hidden-menu-div a{
     border-bottom:1px dotted #fff;
-    color:var(--site_color_alt);
+    color:var(--text);
 }
 
 .invest_now_button{
     padding:6px 12px;
-    color:var(--site_color_alt);
+    color:var(--text);
     border-radius:6px;
-    background-color:var(--site_color_alt);
+    background-color:var(--text);
     font-size:17px;
     border:none;
 }
 
 .message_success{
-    background-color:var(--site_color_alt);
-    color:var(--site_color_main);
+    background-color:var(--text);
+    color:var(--background);
     border-radius:3px;
     padding:4px;
     margin:8px 8px;
@@ -2508,9 +2508,9 @@ h1, h2, h3, h4, h5, h6{
     height:39px;
     top:59px;
     left:0;
-    background-color:var(--site_color_alt);
+    background-color:var(--text);
     padding:9px 6px;
-    box-shadow:0 0 3px 0 var(--site_color_alt);
+    box-shadow:0 0 3px 0 var(--text);
 }
 
 .site_content_and_menu_sellers .site_content {
@@ -2618,7 +2618,7 @@ h1, h2, h3, h4, h5, h6{
 
     .action_button{
         padding: 12px 24px;
-        background-color: var(--site_color_alt);
+        background-color: var(--text);
         margin:0 3%;
         border-radius: 8px;
     }
