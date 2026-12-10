@@ -149,48 +149,48 @@ HTML;
                     <!-- TOP CATEGORIES start -->
                     <section class="section categories-section">
                         <div class="section-heading">
-                            <h2>Shop Our Top Categories</h2>
-                            <a href="#">View all <i class="fas fa-arrow-right"></i></a>
+                            <h2>Our Top Categories</h2>
+                            <a href="#">View all <i class="fa fa-arrow-right"></i></a>
                         </div>
                         <div class="categories-grid">
                             <a href="#" class="category-card">
                                 <div class="category-icon green">
-                                    <i class="fas fa-shopping-cart"></i>
+                                    <i class="fa fa-shopping-cart"></i>
                                 </div>
                                 <h3>Marketplace</h3>
                                 <p>(Products)</p>
                             </a>
                             <a href="#" class="category-card">
                                 <div class="category-icon orange">
-                                    <i class="fas fa-shopping-basket"></i>
+                                    <i class="fa fa-shopping-basket"></i>
                                 </div>
                                 <h3>Supermarket</h3>
                                 <p>(Groceries)</p>
                             </a>
                             <a href="#" class="category-card">
                                 <div class="category-icon blue">
-                                    <i class="fas fa-wrench"></i>
+                                    <i class="fa fa-wrench"></i>
                                 </div>
                                 <h3>Artisan Services</h3>
                                 <p>(Repairs &amp; More)</p>
                             </a>
                             <a href="#" class="category-card">
                                 <div class="category-icon blue">
-                                    <i class="fas fa-mobile-alt"></i>
+                                    <i class="fa fa-mobile-alt"></i>
                                 </div>
                                 <h3>Financial Services</h3>
                                 <p>(Airtime, Bills)</p>
                             </a>
                             <a href="#" class="category-card">
                                 <div class="category-icon green">
-                                    <i class="fas fa-motorcycle"></i>
+                                    <i class="fa fa-motorcycle"></i>
                                 </div>
                                 <h3>Logistics</h3>
                                 <p>(Delivery)</p>
                             </a>
                             <a href="#" class="category-card">
                                 <div class="category-icon blue">
-                                    <i class="fas fa-cube"></i>
+                                    <i class="fa fa-cube"></i>
                                 </div>
                                 <h3>More Services</h3>
                                 <p>(And Beyond)</p>
