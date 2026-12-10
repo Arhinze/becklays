@@ -1340,18 +1340,13 @@ h1, h2, h3, h4, h5, h6{
     border:1px solid #888;
 }
 
-.header_shopping_cart, .header_search_icon {
+.header_search_icon {
     position:absolute;
     float:right;
-    right:15px;
+    right:5px;
     top:18px;
     font-size:24px;
     color:#000
-}
-
-.header_search_icon {
-    right:72px;
-    top:15px;
 }
 
 .menu_div {
