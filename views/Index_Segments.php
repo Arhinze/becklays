@@ -203,10 +203,11 @@ HTML;
 
 
                echo <<<HTML
+                    <div class="deal_header">Hot deals ⚡</div>
+                    
                     <!-- All selling on site starts -->
                     <!-- 6 to 12 -->
                     <div class="topselling_div" style="flex-wrap:wrap"><!-- .flex_div starts(.topselling) --> 
-                        <div class="deal_header">Hot deals ⚡</div>
 HTML;
                         $select_call2_stmt = Index_Segments::$pdo->prepare("SELECT * FROM products WHERE `label` = ? ORDER BY product_id DESC LIMIT ?, ?");
                         $select_call2_stmt->execute(["hot-deals",0,6]);
