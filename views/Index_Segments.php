@@ -150,45 +150,45 @@ HTML;
                     <section class="section categories-section">
                         <div class="section-heading">
                             <h2>Our Top Categories</h2>
-                            <a href="#">View all <i class="fa fa-arrow-right"></i></a>
+                            <a href="">View all <i class="fa fa-arrow-right"></i></a>
                         </div>
                         <div class="categories-grid">
-                            <a href="#" class="category-card">
+                            <a href="" class="category-card">
                                 <div class="category-icon green">
                                     <i class="fa fa-shopping-cart"></i>
                                 </div>
                                 <h3>Marketplace</h3>
                                 <p>(Products)</p>
                             </a>
-                            <a href="#" class="category-card">
+                            <a href="" class="category-card">
                                 <div class="category-icon orange">
                                     <i class="fa fa-shopping-basket"></i>
                                 </div>
                                 <h3>Supermarket</h3>
                                 <p>(Groceries)</p>
                             </a>
-                            <a href="#" class="category-card">
+                            <a href="" class="category-card">
                                 <div class="category-icon blue">
                                     <i class="fa fa-wrench"></i>
                                 </div>
                                 <h3>Artisan Services</h3>
                                 <p>(Repairs &amp; More)</p>
                             </a>
-                            <a href="#" class="category-card">
+                            <a href="" class="category-card">
                                 <div class="category-icon blue">
                                     <i class="fa fa-money"></i>
                                 </div>
                                 <h3>Financial Services</h3>
                                 <p>(Airtime, Bills)</p>
                             </a>
-                            <a href="#" class="category-card">
+                            <a href="" class="category-card">
                                 <div class="category-icon green">
                                     <i class="fa fa-motorcycle"></i>
                                 </div>
                                 <h3>Logistics</h3>
                                 <p>(Delivery)</p>
                             </a>
-                            <a href="#" class="category-card">
+                            <a href="" class="category-card">
                                 <div class="category-icon blue">
                                     <i class="fa fa-cube"></i>
                                 </div>
@@ -203,7 +203,11 @@ HTML;
 
 
                echo <<<HTML
-                    <div class="deal_header">Hot deals ⚡</div>
+                    <!--<div class="deal_header"></div>-->
+                    <div class="section-heading">
+                        <h2>Hot deals ⚡</h2>
+                        <a href="">View all <i class="fa fa-arrow-right"></i></a>
+                    </div>
 
                     <!-- All selling on site starts -->
                     <!-- 6 to 12 -->
@@ -266,7 +270,7 @@ HTML;
                             <h2>Shop with Confidence</h2>
                             <p>Your safety and satisfaction<br>is our priority.</p>
                         </div>
-                        <a href="#" class="confidence-button">
+                        <a href="" class="confidence-button">
                             Learn More <i class="fa fa-arrow-right"></i>
                         </a>
                         <div class="lock-icon">
