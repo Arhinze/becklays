@@ -546,13 +546,13 @@ HTML;
             <!-- .footer_menu starts -->
             <div class="footer_menu">
                 <div class="footer_menu_items">
-                    <i class="far fa-clock"></i> <span>24/7 Support</span>
+                    <i class="fa fa-clock-o"></i> <span>24/7 Support</span>
                 </div>
                 <div class="footer_menu_items">
-                    <i class="fas fa-sync-alt"></i> <span>Easy Returns</span>
+                    <i class="fa fa-spinner"></i> <span>Easy Returns</span>
                 </div>
                 <div class="footer_menu_items">
-                    <i class="fas fa-truck"></i> <span>Nationwide Delivery</span>
+                    <i class="fa fa-truck"></i> <span>Nationwide Delivery</span>
                 </div>
             </div>
             <!-- .footer_menu ends -->
