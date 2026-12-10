@@ -1024,11 +1024,11 @@ button {
 }
 
 .deal_add_to_cart {
-    padding:3px;
+    padding:6px 3px;
     background-color: var(--primary);
     color:var(--background);
     border-radius: 6px;
-    font-size: 12px;
+    font-size: 14px;
     text-align: center;
     margin-top: 3px;
 }
