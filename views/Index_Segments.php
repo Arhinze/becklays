@@ -120,7 +120,8 @@ HTML;
         return <<<HTML
             <div class="site_menu"><!-- .site_menu starts -->
                 <input type="checkbox" id="menu-box" class="menu-box" style="display:none"/>
-                <ul class="menu_list"><!-- .menu_list starts --> 
+                <ul class="menu_list"><!-- .menu_list starts -->
+                    <label for="menu-box"><div class="grey_area"></div></label> 
                     <li><h3>All Categories</h3></li>
                     <li><a href="">Marketplace</a></li>
                     <li><a href="">Supermarket</a></li>
@@ -129,7 +130,6 @@ HTML;
                     <li><a href="">Logistics</a> </li>
                     <li style="margin-top:30px"></li>
                 </ul><!-- .menu_list ends -->
-                <label for="menu-box"><div class="grey_area"></div></label>
             </div><!-- .site_menu ends -->
 HTML;
     }
