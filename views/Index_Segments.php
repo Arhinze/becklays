@@ -34,7 +34,7 @@ class Index_Segments{
                     <i class="fa fa-search" style="font-size:21px"></i>
                 </div>
 
-                <div class="header_search_icon" style="margin-left:6px;margin-top:8px">
+                <div class="header_search_icon" style="margin-left:1px;margin-top:8px">
                     <i class="fa fa-heart-o" style="font-size:21px"></i>
                 </div>
 
@@ -44,7 +44,7 @@ class Index_Segments{
                 </div> 
 
                 <div class="header_shopping_cart">
-                    <span id="index_num_of_products_in_cart" style="font-size:12px;padding:1px 5px;margin-left:-4px;border-radius:100%;color:#fff;background-color:#ff9100">$number_of_products_in_cart</span><a href="/cart"><img src="/static/images/icons/shopping_cart.png"/><!--<i class="fa fa-shopping-cart" style="color:#ff9100"></i>--></a>
+                    <a href="/cart"><img src="/static/images/icons/shopping_cart.png" style="width:24px;height:auto"/><!--<i class="fa fa-shopping-cart" style="color:#ff9100"></i>--></a><span id="index_num_of_products_in_cart" style="font-size:12px;padding:1px 5px;margin-left:-4px;border-radius:100%;color:#fff;background-color:#ff9100">$number_of_products_in_cart</span>
                 </div> 
             </div> <a name="#top"></a> 
             <!-- end of .headers --> 
