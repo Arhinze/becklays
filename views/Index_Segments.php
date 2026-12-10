@@ -257,6 +257,23 @@ HTML;
 
 
             echo<<<HTML
+                    <!-- SHOP WITH CONFIDENCE starts -->
+                    <section class="confidence-banner">
+                        <div class="confidence-icon">
+                            <i class="fa fa-shirtsinbulk"></i>
+                        </div>
+                        <div class="confidence-text">
+                            <h2>Shop with Confidence</h2>
+                            <p>Your safety and satisfaction<br>is our priority.</p>
+                        </div>
+                        <a href="#" class="confidence-button">
+                            Learn More <i class="fa fa-arrow-right"></i>
+                        </a>
+                        <div class="lock-icon">
+                            <i class="fa fa-lock"></i>
+                        </div>
+                    </section>
+                    <!-- SHOP WITH CONFIDENCE ends -->
                 </div><!-- .site_content ends -->
                 </div><!-- .site_content_and_menu ends -->
                 </div><!--.main_body end-->
