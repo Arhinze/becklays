@@ -232,7 +232,7 @@ HTML;
                                                 </span>
                                             </div>
                                             <span class="deal_price_black">
-                                                <b>N$sel_c2_price</b> <s class="deal_former_price">N$sel_c2_former_price</s>
+                                                <b>₦$sel_c2_price</b> <s class="deal_former_price">₦$sel_c2_former_price</s>
                                             </span>
                                             <div class="star_and_rating">
                                                 <i class="fa fa-star"></i> <b>4.6</b> <span style="color:#888"> | </span> 1,000+ sold
