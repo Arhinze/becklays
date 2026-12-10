@@ -217,6 +217,7 @@ HTML;
                             $i=0;
                             foreach ($select_call2_data as $sel_c2) {
                                 $i++;
+                                $product_name = ucfirst($sel_c2->product_name);
                                 $short_description = substr($sel_c2->description,0,36);
                                 $sel_c2_price = number_format($sel_c2->price);
                                 $sel_c2_former_price = number_format($sel_c2->former_price);
@@ -227,7 +228,7 @@ HTML;
                                         <div class="below_deal_img"><!-- .below_deal_img starts -->
                                             <div class="topselling_choice_and_title">
                                                 <span>
-                                                    $sel_c2->product_name
+                                                    $product_name
                                                 </span>
                                             </div>
                                             <span class="deal_price_black">
