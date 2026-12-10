@@ -1378,9 +1378,9 @@ h1, h2, h3, h4, h5, h6{
 } 
 
 .all_categories{
-    background-color:var(--primary);
+    background-color:var(--background);
     border-radius: 6px;
-    color:var(--background);
+    color:var(--text);
     padding:9px 12px;
     position:absolute;
     font-weight:bold;
