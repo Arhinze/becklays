@@ -1013,7 +1013,7 @@ button {
     border:1px solid #ccc6c6/**/;
     border-radius: 6px;
     box-shadow: 0 0 3px #888;
-    background-color: #fdfff5;
+    background-color: var(--background);
     padding:1px 1px 6px 1px;
     height:fit-content;
 }
@@ -1023,6 +1023,12 @@ button {
     background-color: #eeeaea;
 }
 
+.deal_add_to_cart {
+    padding:3px;
+    background-color: var(--primary);
+    color:var(--background);
+    border-radius: 6px;
+}
 
 
 .deal_img {

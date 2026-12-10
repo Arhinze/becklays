@@ -204,7 +204,7 @@ HTML;
 
                echo <<<HTML
                     <div class="deal_header">Hot deals ⚡</div>
-                    
+
                     <!-- All selling on site starts -->
                     <!-- 6 to 12 -->
                     <div class="topselling_div" style="flex-wrap:wrap"><!-- .flex_div starts(.topselling) --> 
@@ -227,9 +227,8 @@ HTML;
                                         <img src="/static/images/$sel_c2->image1" class="deal_img" onerror="this.onerror=null; this.src='/static/images/image-placeholder.png';"/>   
                                         <div class="below_deal_img"><!-- .below_deal_img starts -->
                                             <div class="topselling_choice_and_title">
-                                                <span class="topselling_choice"> Choice </span> &nbsp;
                                                 <span>
-                                                    $short_description...
+                                                    $sel_c2->product_name
                                                 </span>
                                             </div>
                                             <span class="deal_price_black">
@@ -239,8 +238,8 @@ HTML;
                                                 <i class="fa fa-star"></i> <b>4.6</b> <span style="color:#888"> | </span> 1,000+ sold
                                             </div>
             
-                                            <div class="topselling_text">
-                                                <i class="fa fa-fire"></i> Top selling
+                                            <div class="deal_add_to_cart">
+                                                Add to Cart
                                             </div>
                                         </div><!-- .below_deal_img ends -->
                                         </a><!-- link to product page ends -->
