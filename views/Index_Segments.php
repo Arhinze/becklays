@@ -101,9 +101,8 @@ HTML;
             <div class="menu_div"><!-- .menu_div starts -->  
                 <div class="menu">
                     <label for="menu-box"><div class="all_categories"><i class="fa fa-bars"></i>&nbsp; All &nbsp; <i class="fa fa-angle-down"></i></div></label>
-
-                    <div class="menu_item" style="margin-left:99px"><a href="/category/women">Women</a></div>
-                    <div class="menu_item"><a href="">Marketplace</a></div>
+                    
+                    <div class="menu_item" style="margin-left:99px"><a href="">Marketplace</a></div>
                     <div class="menu_item"><a href="">Supermarket</a></div>
                     <div class="menu_item"><a href="">Services</a></div>
                     <div class="menu_item"><a href="">Finance</a></div>
@@ -123,8 +122,6 @@ HTML;
                 <input type="checkbox" id="menu-box" class="menu-box" style="display:none"/>
                 <ul class="menu_list"><!-- .menu_list starts --> 
                     <li><h3>All Categories</h3></li>
-                    <li><a href="/my-account" style="color:#fff;font-weight:bold;background-color:green;padding:6px 12px;border-radius:12px"><i class="fa fa-user"></i>&nbsp; My Account</a></li>
-                    <li><a href="/wishlist" style="color:red"><i class="fa fa-heart" style="color:red"></i> Wishlist</a></li>
                     <li><a href="">Marketplace</a></li>
                     <li><a href="">Supermarket</a></li>
                     <li><a href="">Services</a></li>

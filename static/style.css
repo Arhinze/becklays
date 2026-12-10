@@ -1354,7 +1354,7 @@ h1, h2, h3, h4, h5, h6{
     padding:0;
     overflow:scroll;
     width:93%;
-    background-color: #ffe2bb;
+    background-color: var(--background);
     border-radius: 6px;
     /* Hide scrollbar for IE, Edge and Firefox */
     -ms-overflow-style: none;  /* IE and Edge */
@@ -1375,9 +1375,9 @@ h1, h2, h3, h4, h5, h6{
 } 
 
 .all_categories{
-    background-color: #ffebda;
+    background-color:var(--primary);
     border-radius: 6px;
-    color:#ff9100;
+    color:var(--background);
     padding:9px 12px;
     position:absolute;
     font-weight:bold;
