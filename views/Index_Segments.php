@@ -128,8 +128,8 @@ HTML;
                     <li><a href="">Finance</a></li>
                     <li><a href="">Logistics</a> </li>
                     <li style="margin-top:30px"></li>
-                    <label for="menu-box"><div class="grey_area"></div></label>
                 </ul><!-- .menu_list ends -->
+                <label for="menu-box"><div class="grey_area"></div></label>
             </div><!-- .site_menu ends -->
 HTML;
     }
