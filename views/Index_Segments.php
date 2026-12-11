@@ -437,7 +437,7 @@ HTML;
                         <a href="">View all <i class="fa fa-arrow-right"></i></a>
                     </div>
                     <div style="display:flex;justify-content:space-around">
-                        <div class="confidence-button">Quick Buy: <i class="fa fa-phone"></i> Airtime / <i class="fa fa-web"></i> Data</div>
+                        <div class="confidence-button">Quick Buy: <i class="fa fa-mobile-phone"></i> Airtime / <i class="fa fa-web"></i> Data</div>
                     </div>
                     <div class="categories-grid">
                         <a href="" class="category-card">
