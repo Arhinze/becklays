@@ -1026,6 +1026,7 @@ button {
 .deal_add_to_cart {
     padding:6px 3px;
     background-color: var(--primary);
+    border: 1px solid var(--primary);
     color:var(--background);
     border-radius: 6px;
     font-size: 14px;

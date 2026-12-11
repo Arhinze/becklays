@@ -258,6 +258,57 @@ HTML;
                     <!--<div class="topselling_div" style="flex-wrap:wrap" id="load_more_12" data-offset = "12"></div>-->
 HTML;
 
+            echo <<<HTML
+                    <!--<div class="deal_header"></div>-->
+                    <div class="section-heading">
+                        <h2>Supermarket</h2>
+                        <a href="">View all <i class="fa fa-arrow-right"></i></a>
+                    </div>
+                    <!-- All selling on site starts -->
+                    <!-- 6 to 12 -->
+                    <div class="topselling_div" style="flex-wrap:wrap"><!-- .flex_div starts(.topselling) --> 
+HTML;
+                        $select_call2_stmt = Index_Segments::$pdo->prepare("SELECT * FROM products WHERE `label` = ? ORDER BY product_id DESC LIMIT ?, ?");
+                        $select_call2_stmt->execute(["supermarket",0,6]);
+                        $select_call2_data = $select_call2_stmt->fetchAll(PDO::FETCH_OBJ);
+
+                        if (count($select_call2_data)>0) { 
+                            $i=0;
+                            foreach ($select_call2_data as $sel_c2) {
+                                $i++;
+                                $product_name = ucfirst($sel_c2->product_name);
+                                $short_description = substr($sel_c2->description,0,36);
+                                $sel_c2_price = number_format($sel_c2->price);
+                                $sel_c2_former_price = number_format($sel_c2->former_price);
+                                
+                                echo <<<HTML
+                                    <div class="deal_div"><!-- .deal_div starts --> 
+                                        <img src="/static/images/$sel_c2->image1" class="deal_img" onerror="this.onerror=null; this.src='/static/images/image-placeholder.png';"/>   
+                                        <div class="below_deal_img"><!-- .below_deal_img starts -->
+                                            <div class="topselling_choice_and_title">
+                                                <span>
+                                                    $product_name
+                                                </span>
+                                            </div>
+                                            <span class="deal_price_black">
+                                                <b>₦$sel_c2_price</b> <s class="deal_former_price">₦$sel_c2_former_price</s>
+                                            </span>
+                                            <div class="deal_add_to_cart" style="background-color:#fff;color:#000">
+                                                View Branch
+                                            </div>
+                                        </div><!-- .below_deal_img ends -->
+                                    </div><!-- .deal_div ends -->
+HTML;
+                            }
+                        }
+                echo <<<HTML
+                    </div><!-- .flex_div(.topselling_div) ends -->
+                    <!-- All selling on site ends -->
+
+                    <!-- Loading More Products: -->
+                    <!--<div class="topselling_div" style="flex-wrap:wrap" id="load_more_12" data-offset = "12"></div>-->
+HTML;
+
 
 
             echo<<<HTML
@@ -278,10 +329,12 @@ HTML;
                         </div>
                     </section>
                     <!-- SHOP WITH CONFIDENCE ends -->
+HTML;
+
+            echo<<<HTML
                 </div><!-- .site_content ends -->
                 </div><!-- .site_content_and_menu ends -->
                 </div><!--.main_body end-->
-
 HTML;
        }
                                                                 
