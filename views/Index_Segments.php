@@ -492,7 +492,26 @@ HTML;
                     </div>
                 </section>
                 <!-- FINANCIAL SERVICES end -->
+HTML;
 
+            echo<<<HTML
+                <!-- PAY WITH EASE starts -->
+                <section class="confidence-banner">
+                    <div class="confidence-icon">
+                        <i class="fa fa-shirtsinbulk"></i>
+                    </div>
+                    <div class="confidence-text">
+                        <h2>Pay With Ease</h2>
+                        <p>Online subscriptions and purchases<br>made super simple.</p>
+                    </div>
+                    <a href="" class="confidence-button">
+                        Learn More <i class="fa fa-arrow-right"></i>
+                    </a>
+                    <div class="lock-icon">
+                        <i class="fa fa-lock"></i>
+                    </div>
+                </section>
+                <!-- PAY WITH EASE ends -->
 HTML;
 
             echo<<<HTML
