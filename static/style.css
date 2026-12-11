@@ -1009,7 +1009,7 @@ button {
 }
 
 .deal_div {
-    margin:3px;
+    margin:6px 2px;
     border:1px solid #ccc6c6/**/;
     border-radius: 6px;
     box-shadow: 0 0 3px #888;
