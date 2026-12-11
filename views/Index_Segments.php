@@ -524,7 +524,7 @@ HTML;
                 </div>
                 <div style="display:flex;justify-content:space-around;width:100%;margin-top:12px">
                     <input type="text" placeholder="Enter Order Number" style="width:70%;height:42px;font-size:15px;padding:12px 6px;border-radius:6px"/>
-                    <button class="confidence-button" style="font-size:15px;Padding:12px 6px;width:20%;border-radius:6px;font-weight:bold;text-align:center">Track Order</button>
+                    <button class="confidence-button" style="font-size:15px;Padding:12px 6px;width:26%;border-radius:6px;font-weight:bold;text-align:center">Track Order</button>
                 </div>
 HTML;
 
