@@ -258,6 +258,26 @@ HTML;
                     <!--<div class="topselling_div" style="flex-wrap:wrap" id="load_more_12" data-offset = "12"></div>-->
 HTML;
 
+            echo<<<HTML
+                <!-- SHOP WITH CONFIDENCE starts -->
+                <section class="confidence-banner">
+                    <div class="confidence-icon">
+                        <i class="fa fa-shirtsinbulk"></i>
+                    </div>
+                    <div class="confidence-text">
+                        <h2>Shop with Confidence</h2>
+                        <p>Your safety and satisfaction<br>is our priority.</p>
+                    </div>
+                    <a href="" class="confidence-button">
+                        Learn More <i class="fa fa-arrow-right"></i>
+                    </a>
+                    <div class="lock-icon">
+                        <i class="fa fa-lock"></i>
+                    </div>
+                </section>
+                <!-- SHOP WITH CONFIDENCE ends -->
+HTML;
+
             echo <<<HTML
                     <!--<div class="deal_header"></div>-->
                     <div class="section-heading">
@@ -311,27 +331,6 @@ HTML;
                     <!--<div class="topselling_div" style="flex-wrap:wrap" id="load_more_12" data-offset = "12"></div>-->
 HTML;
 
-
-
-            echo<<<HTML
-                    <!-- SHOP WITH CONFIDENCE starts -->
-                    <section class="confidence-banner">
-                        <div class="confidence-icon">
-                            <i class="fa fa-shirtsinbulk"></i>
-                        </div>
-                        <div class="confidence-text">
-                            <h2>Shop with Confidence</h2>
-                            <p>Your safety and satisfaction<br>is our priority.</p>
-                        </div>
-                        <a href="" class="confidence-button">
-                            Learn More <i class="fa fa-arrow-right"></i>
-                        </a>
-                        <div class="lock-icon">
-                            <i class="fa fa-lock"></i>
-                        </div>
-                    </section>
-                    <!-- SHOP WITH CONFIDENCE ends -->
-HTML;
 
             echo<<<HTML
                 </div><!-- .site_content ends -->
