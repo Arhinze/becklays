@@ -464,10 +464,10 @@ HTML;
                 </section>
 
                 <section class="section categories-section">
+                    <div style="display:flex;justify-content:space-around;margin-bottom:12px">
+                        <div class="confidence-button"> More bills: </div>
+                    </div>
                     <div class="categories-grid">
-                        <div style="display:flex;justify-content:space-around;margin-bottom:12px">
-                            <div class="confidence-button"> More bills: </div>
-                        </div>
                         <a href="" class="category-card">
                             <div class="category-icon green">
                                 <i class="fa fa-flash"></i>
