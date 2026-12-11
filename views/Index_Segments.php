@@ -309,9 +309,9 @@ HTML;
                                                     $product_name
                                                 </span>
                                             </div>
-                                            <span>
+                                            <div>
                                                 $short_description<!-- actually: Supermarket Location, not short_description -->
-                                            </span>
+                                            </div>
                                             <div class="deal_price_black">
                                                 <b>$sel_c2->price km</b><!-- actually: distance, not price -->
                                             </div>
