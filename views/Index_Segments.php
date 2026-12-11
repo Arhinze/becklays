@@ -309,12 +309,12 @@ HTML;
                                                     $product_name
                                                 </span>
                                             </div>
-                                            <span class="deal_price_black">
+                                            <span>
                                                 $short_description<!-- actually: Supermarket Location, not short_description -->
                                             </span>
-                                            <span class="deal_price_black">
+                                            <div class="deal_price_black">
                                                 <b>$sel_c2->price</b><!-- actually: distance, not price -->
-                                            </span>
+                                            </div>
                                             <div class="deal_add_to_cart" style="background-color:#fff;color:#000">
                                                 View Branch
                                             </div>
