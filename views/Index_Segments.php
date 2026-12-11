@@ -520,7 +520,7 @@ HTML;
                     <a href="">View all <i class="fa fa-arrow-right"></i></a>
                 </div>
                 <div style="display:flex;justify-content:space-around;width:100%">
-                    <img src="/static/images/track_your_order.png" style="width:fit-content;height:auto"/>
+                    <img src="/static/images/track_your_order.png" style="width:96%;height:auto"/>
                 </div>
 HTML;
 
