@@ -280,7 +280,7 @@ HTML;
 
             echo <<<HTML
                     <!--<div class="deal_header"></div>-->
-                    <div class="section-heading">
+                    <div class="section-heading" style="margin-top:21px">
                         <h2>Supermarket</h2>
                         <a href="">View all <i class="fa fa-arrow-right"></i></a>
                     </div>
