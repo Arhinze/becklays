@@ -392,7 +392,8 @@ button {
 }
 
 .category-icon-image img{
-    
+    width:90%;
+    height:auto
 }
 
 .category-icon.green {
