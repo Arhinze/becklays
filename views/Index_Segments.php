@@ -461,7 +461,9 @@ HTML;
                             </div>
                         </a>
                     </div>
+                </section>
 
+                <section class="section categories-section">
                     <div class="categories-grid">
                         <div style="display:flex;justify-content:space-around;margin-bottom:12px">
                             <div class="confidence-button"> More bills: </div>
