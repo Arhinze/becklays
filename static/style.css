@@ -391,11 +391,6 @@ button {
     justify-content: space-around;
 }
 
-.category-icon-image img{
-    width:90%;
-    height:auto
-}
-
 .category-icon.green {
     color: #07966b;
     background: #e0f7ec;

@@ -436,8 +436,8 @@ HTML;
                         <h2>Financial Services</h2>
                         <a href="">View all <i class="fa fa-arrow-right"></i></a>
                     </div>
-                    <div style="display:flex;justify-content:space-around">
-                        <div class="confidence-button">Quick Buy: <i class="fa fa-mobile-phone"></i> Airtime / <i class="fa fa-web"></i> Data</div>
+                    <div style="display:flex;justify-content:space-around;margin-bottom:12px">
+                        <div class="confidence-button">Quick Buy: <i class="fa fa-mobile-phone"></i> Airtime / <i class="fa fa-globe"></i> Data</div>
                     </div>
                     <div class="categories-grid">
                         <a href="" class="category-card">
@@ -460,6 +460,12 @@ HTML;
                                 <img src="/static/images/icons/9mobile.png"/>
                             </div>
                         </a>
+                    </div>
+
+                    <div class="categories-grid">
+                        <div style="display:flex;justify-content:space-around;margin-bottom:12px">
+                            <div class="confidence-button"> More bills: </div>
+                        </div>
                         <a href="" class="category-card">
                             <div class="category-icon green">
                                 <i class="fa fa-flash"></i>
