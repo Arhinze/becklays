@@ -336,7 +336,7 @@ HTML;
                     </div>
                     <div class="confidence-text">
                         <h2>Pick From a Variety</h2>
-                        <p>We have limitless amount of products<br>you can pick from.</p>
+                        <p>We have limitless amount of products<br>from several outlets.</p>
                     </div>
                     <a href="" class="confidence-button">
                         Learn More <i class="fa fa-arrow-right"></i>
@@ -427,6 +427,69 @@ HTML;
                     </div>
                 </section>
                 <!-- HIRE TRUSTED PROFESSIONALS ends -->
+HTML;
+
+           echo <<<HTML
+                <!-- FINANCIAL SERVICES start -->
+                <section class="section categories-section">
+                    <div class="section-heading">
+                        <h2>Our Top Categories</h2>
+                        <a href="">View all <i class="fa fa-arrow-right"></i></a>
+                    </div>
+                    <div>Quick Buy: Airtime/Data</div>
+                    <div class="categories-grid">
+                        <a href="" class="category-card">
+                            <div class="category-icon-image">
+                                <img src="/static/images/icons/mtn.png"/>
+                            </div>
+                        </a>
+                        <a href="" class="category-card">
+                            <div class="category-icon-image">
+                                <img src="/static/images/icons/airtel.png"/>
+                            </div>
+                        </a>
+                        <a href="" class="category-card">
+                            <div class="category-icon-image">
+                                <img src="/static/images/icons/glo.png"/>
+                            </div>
+                        </a>
+                        <a href="" class="category-card">
+                            <div class="category-icon-image">
+                                <img src="/static/images/icons/9mobile.png"/>
+                            </div>
+                        </a>
+                        <a href="" class="category-card">
+                            <div class="category-icon green">
+                                <i class="fa fa-flash"></i>
+                            </div>
+                            <h3>Electricity Bills</h3>
+                            <p>AEDC, EKEDC, PHED</p>
+                        </a>
+                        <a href="" class="category-card">
+                            <div class="category-icon blue">
+                                <i class="fa fa-television"></i>
+                            </div>
+                            <h3>Cable TV</h3>
+                            <p>DSTV, GOTV, Startimes</p>
+                        </a>
+                        <a href="" class="category-card">
+                            <div class="category-icon green">
+                                <i class="fa fa-tint"></i>
+                            </div>
+                            <h3>Water Bills</h3>
+                            <p>Edo, Ibadan, Lagos</p>
+                        </a>
+                        <a href="" class="category-card">
+                            <div class="category-icon blue">
+                                <i class="fa fa-cube"></i>
+                            </div>
+                            <h3>More Bills</h3>
+                            <p>And More...</p>
+                        </a>
+                    </div>
+                </section>
+                <!-- FINANCIAL SERVICES end -->
+
 HTML;
 
             echo<<<HTML
