@@ -515,12 +515,16 @@ HTML;
 HTML;
 
             echo <<<HTML
-                <div class="section-heading">
+                <div class="section-heading" style="margin-top:15px">
                     <h2>Logistics <i class="fa fa-motorcycle"></i></h2>
                     <a href="">View all <i class="fa fa-arrow-right"></i></a>
                 </div>
                 <div style="display:flex;justify-content:space-around;width:100%">
-                    <img src="/static/images/track_your_order.png" style="width:96%;height:auto"/>
+                    <img src="/static/images/track_your_order.png" style="width:96%;height:auto;border-radius:6px"/>
+                </div>
+                <div style="display:flex;justify-content:space-around;width:100%">
+                    <input type="text" placeholder="Enter Order Number" style="width:80%;height:27px;font-size:15px"/>
+                    <button class="confidence-text" style="font-size:15px;Padding:12px 6px;width:15%">Track Order</button>
                 </div>
 HTML;
 
