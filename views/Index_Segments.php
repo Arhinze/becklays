@@ -313,7 +313,7 @@ HTML;
                                                 $short_description<!-- actually: Supermarket Location, not short_description -->
                                             </span>
                                             <div class="deal_price_black">
-                                                <b>$sel_c2->price</b><!-- actually: distance, not price -->
+                                                <b>$sel_c2->price km</b><!-- actually: distance, not price -->
                                             </div>
                                             <div class="deal_add_to_cart" style="background-color:#fff;color:#000">
                                                 View Branch
