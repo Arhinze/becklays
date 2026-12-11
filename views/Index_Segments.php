@@ -305,11 +305,9 @@ HTML;
                                         <img src="/static/images/$sel_c2->image1" class="deal_img" onerror="this.onerror=null; this.src='/static/images/image-placeholder.png';"/>   
                                         <div class="below_deal_img"><!-- .below_deal_img starts -->
                                             <div class="topselling_choice_and_title">
-                                                <span>
-                                                    $product_name
-                                                </span>
+                                                <b style="font-size:14px"> $product_name </b>
                                             </div>
-                                            <div>
+                                            <div style="font-size:12px;margin-bottom:8px">
                                                 $short_description<!-- actually: Supermarket Location, not short_description -->
                                             </div>
                                             <div class="deal_price_black">
