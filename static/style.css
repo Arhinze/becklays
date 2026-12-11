@@ -386,6 +386,15 @@ button {
     font-size: 25px;
 }
 
+.category-icon-image {
+    display:flex;
+    justify-content: space-around;
+}
+
+.category-icon-image img{
+    
+}
+
 .category-icon.green {
     color: #07966b;
     background: #e0f7ec;
