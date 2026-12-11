@@ -410,6 +410,26 @@ HTML;
 HTML;
 
             echo<<<HTML
+                <!-- HIRE TRUSTED PROFESSIONALS starts -->
+                <section class="confidence-banner">
+                    <div class="confidence-icon">
+                        <i class="fa fa-shirtsinbulk"></i>
+                    </div>
+                    <div class="confidence-text">
+                        <h2>Hire Trusted Professionals</h2>
+                        <p>Get your projects done<br>and time saved.</p>
+                    </div>
+                    <a href="" class="confidence-button">
+                        Learn More <i class="fa fa-arrow-right"></i>
+                    </a>
+                    <div class="lock-icon">
+                        <i class="fa fa-lock"></i>
+                    </div>
+                </section>
+                <!-- HIRE TRUSTED PROFESSIONALS ends -->
+HTML;
+
+            echo<<<HTML
                 </div><!-- .site_content ends -->
                 </div><!-- .site_content_and_menu ends -->
                 </div><!--.main_body end-->
