@@ -529,6 +529,26 @@ HTML;
 HTML;
 
             echo<<<HTML
+                <!-- SPEEDY DELIVERY starts -->
+                <section class="confidence-banner">
+                    <div class="confidence-icon">
+                        <i class="fa fa-shirtsinbulk"></i>
+                    </div>
+                    <div class="confidence-text">
+                        <h2>Speedy Delivery</h2>
+                        <p>Your Orders get to you in a few hours<br>or a few days.</p>
+                    </div>
+                    <a href="" class="confidence-button">
+                        Learn More <i class="fa fa-arrow-right"></i>
+                    </a>
+                    <div class="lock-icon">
+                        <i class="fa fa-lock"></i>
+                    </div>
+                </section>
+                <!-- SPEEDY DELIVERY ends -->
+HTML;
+
+            echo<<<HTML
                 </div><!-- .site_content ends -->
                 </div><!-- .site_content_and_menu ends -->
                 </div><!--.main_body end-->
