@@ -198,7 +198,6 @@ HTML;
                         </div>
                     </section>
                     <!-- TOP CATEGORIES end -->
-
 HTML;
 
 
@@ -329,6 +328,86 @@ HTML;
                     <!--<div class="topselling_div" style="flex-wrap:wrap" id="load_more_12" data-offset = "12"></div>-->
 HTML;
 
+            echo<<<HTML
+                <!-- PICK FROM A VARIETY starts -->
+                <section class="confidence-banner">
+                    <div class="confidence-icon">
+                        <i class="fa fa-shirtsinbulk"></i>
+                    </div>
+                    <div class="confidence-text">
+                        <h2>Pick From a Variety</h2>
+                        <p>We have limitless amount of products<br>you can pick from.</p>
+                    </div>
+                    <a href="" class="confidence-button">
+                        Learn More <i class="fa fa-arrow-right"></i>
+                    </a>
+                    <div class="lock-icon">
+                        <i class="fa fa-lock"></i>
+                    </div>
+                </section>
+                <!-- PICK FROM A VARIETY ends -->
+HTML;
+
+            echo <<<HTML
+                <!-- ARTISAN SERVICES start -->
+                <section class="section categories-section">
+                    <div class="section-heading">
+                        <h2>Artisan Services</h2>
+                        <a href="">View all <i class="fa fa-arrow-right"></i></a>
+                    </div>
+                    <div class="categories-grid">
+                        <a href="" class="category-card">
+                            <div class="category-icon green">
+                                <i class="fa fa-filter"></i>
+                            </div>
+                            <h3>Plumbers</h3>
+                        </a>
+                        <a href="" class="category-card">
+                            <div class="category-icon orange">
+                                <i class="fa fa-flash"></i>
+                            </div>
+                            <h3>Electricians</h3>
+                        </a>
+                        <a href="" class="category-card">
+                            <div class="category-icon blue">
+                                <i class="fa fa-legal"></i>
+                            </div>
+                            <h3>Carpenters</h3>
+                        </a>
+                        <a href="" class="category-card">
+                            <div class="category-icon blue">
+                                <i class="fa fa-gears"></i>
+                            </div>
+                            <h3>Mechanics</h3>
+                        </a>
+                        <a href="" class="category-card">
+                            <div class="category-icon green">
+                                <i class="fa fa-wpforms"></i>
+                            </div>
+                            <h3>Tailors</h3>
+                        </a>
+                        <a href="" class="category-card">
+                            <div class="category-icon green">
+                                <i class="fa fa-paint-brush"></i>
+                            </div>
+                            <h3>Painters</h3>
+                        </a>
+                        <a href="" class="category-card">
+                            <div class="category-icon green">
+                                <i class="fa fa-snowflake-o"></i>
+                            </div>
+                            <h3>Cleaners</h3>
+                        </a>
+                        <a href="" class="category-card">
+                            <div class="category-icon blue">
+                                <i class="fa fa-cube"></i>
+                            </div>
+                            <h3>More Services</h3>
+                        </a>
+                    </div>
+                </section>
+                <!-- ARTISAN SERVICES end -->
+HTML;
 
             echo<<<HTML
                 </div><!-- .site_content ends -->
