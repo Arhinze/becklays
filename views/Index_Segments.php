@@ -514,6 +514,16 @@ HTML;
                 <!-- PAY WITH EASE ends -->
 HTML;
 
+            echo <<<HTML
+                <div class="section-heading">
+                    <h2>Logistics <i class="fa fa-motorcycle"></i></h2>
+                    <a href="">View all <i class="fa fa-arrow-right"></i></a>
+                </div>
+                <div style="display:flex;justify-content:space-around;width:100%">
+                    <img src="/static/images/track_your_order.png" style="width:fit-content;height:auto"/>
+                </div>
+HTML;
+
             echo<<<HTML
                 </div><!-- .site_content ends -->
                 </div><!-- .site_content_and_menu ends -->
