@@ -433,10 +433,12 @@ HTML;
                 <!-- FINANCIAL SERVICES start -->
                 <section class="section categories-section">
                     <div class="section-heading">
-                        <h2>Our Top Categories</h2>
+                        <h2>Financial Services</h2>
                         <a href="">View all <i class="fa fa-arrow-right"></i></a>
                     </div>
-                    <div>Quick Buy: Airtime/Data</div>
+                    <div style="display:flex;justify-content:space-around">
+                        <div class="confidence-button">Quick Buy: <i class="fa fa-phone"></i> Airtime / <i class="fa fa-web"></i> Data</div>
+                    </div>
                     <div class="categories-grid">
                         <a href="" class="category-card">
                             <div class="category-icon-image">
