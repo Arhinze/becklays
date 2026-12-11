@@ -520,11 +520,11 @@ HTML;
                     <a href="">View all <i class="fa fa-arrow-right"></i></a>
                 </div>
                 <div style="display:flex;justify-content:space-around;width:100%">
-                    <img src="/static/images/track_your_order.png" style="width:96%;height:auto;border-radius:6px"/>
+                    <img src="/static/images/track_your_order.png" style="width:96%;height:auto;border-radius:18px"/>
                 </div>
-                <div style="display:flex;justify-content:space-around;width:100%">
-                    <input type="text" placeholder="Enter Order Number" style="width:70%;height:27px;font-size:15px;padding:12px 6px;border-radius:6px"/>
-                    <button class="confidence-button" style="font-size:15px;Padding:12px 6px;width:15%;border-radius:6px;font-weight:bold">Track Order</button>
+                <div style="display:flex;justify-content:space-around;width:100%;margin-top:12px">
+                    <input type="text" placeholder="Enter Order Number" style="width:70%;height:42px;font-size:15px;padding:12px 6px;border-radius:6px"/>
+                    <button class="confidence-button" style="font-size:15px;Padding:12px 6px;width:15%;border-radius:6px;font-weight:bold;text-align:center">Track Order</button>
                 </div>
 HTML;
 
