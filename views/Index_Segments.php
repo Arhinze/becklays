@@ -530,7 +530,7 @@ HTML;
 
             echo<<<HTML
                 <!-- SPEEDY DELIVERY starts -->
-                <section class="confidence-banner">
+                <section class="confidence-banner" style="margin-top:18px">
                     <div class="confidence-icon">
                         <i class="fa fa-shirtsinbulk"></i>
                     </div>
