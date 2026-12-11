@@ -278,7 +278,6 @@ HTML;
                                 $i++;
                                 $product_name = ucfirst($sel_c2->product_name);
                                 $short_description = substr($sel_c2->description,0,36);
-                                $sel_c2_price = number_format($sel_c2->price);
                                 $sel_c2_former_price = number_format($sel_c2->former_price);
                                 
                                 echo <<<HTML
@@ -291,7 +290,10 @@ HTML;
                                                 </span>
                                             </div>
                                             <span class="deal_price_black">
-                                                <b>₦$sel_c2_price</b> <s class="deal_former_price">₦$sel_c2_former_price</s>
+                                                $short_description<!-- actually: Supermarket Location, not short_description -->
+                                            </span>
+                                            <span class="deal_price_black">
+                                                <b>$sel_c2->price</b><!-- actually: distance, not price -->
                                             </span>
                                             <div class="deal_add_to_cart" style="background-color:#fff;color:#000">
                                                 View Branch
